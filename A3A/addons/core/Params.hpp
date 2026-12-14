@@ -1821,7 +1821,7 @@ class Params
                 hard = 0;
             };
         };
-        default = 0;
+        default = 10;
         lockCondition = "A3A_hasACEMedical;";
         lockConditionTooltip = $STR_params_unconChance_lockCondition;
     };
