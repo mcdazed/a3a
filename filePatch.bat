@@ -5,9 +5,10 @@ cd /d "%ROOTDIR%"
 for %%I in (.) do set CurrDirName=%%~nxI
 echo %CurrDirName%
 
-start "" "steam://openurl/https://google.com"
+start "" "steam://openurl/"
 cls
 echo WAIT FOR STEAM...
+echo MAKE SURE A3A,ACE,MCD ARE BUILT
 pause
 
 mkdir "%userprofile%\AppData\Local\Arma 3"
