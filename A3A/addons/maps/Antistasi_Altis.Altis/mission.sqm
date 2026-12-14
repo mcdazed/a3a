@@ -26,7 +26,7 @@ class EditorData
 		aside[]={0.99943376,-7.5306161e-09,-0.033682499};
 	};
 };
-binarizationWanted=0;
+binarizationWanted=1;
 sourceName="playerslotantistasi";
 addons[]=
 {
