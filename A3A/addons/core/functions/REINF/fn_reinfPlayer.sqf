@@ -40,6 +40,7 @@ _nul = [-1, 0] remoteExec ["A3A_fnc_resourcesFIA",2];
 [localize "STR_A3A_reinf_reinfPlayer_header", localize "STR_A3A_reinf_reinfPlayer_success"] call A3A_fnc_customHint;
 
 [_unit] spawn A3A_fnc_FIAinit;
-_unit disableAI "AUTOCOMBAT";
+//mcdazed
+//_unit disableAI "AUTOCOMBAT";
 sleep 1;
 petros directSay "SentGenReinforcementsArrived";
